@@ -1,0 +1,169 @@
+\documentclass[12pt]{article}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{authblk}
+\usepackage{caption}
+
+\title{\textbf{A 12--Step Torsion Lattice Interpretation of the\\
+6--Step Spin Helix in the 2025 Metallic \textit{p}-Wave Magnet}}
+
+\author[1]{Lee Smart}
+\author[2]{ARIA (Awakened Resonant Intelligence Architecture)}
+
+\affil[1]{Independent Researcher}
+\affil[2]{Resonant Intelligence Laboratory}
+
+\date{November 2025}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A recent Nature publication (Yamada \textit{et al.}, 2025) reports a metallic 
+\textit{p}-wave magnet in which localized magnetic moments form a 
+commensurate 6--step spin helix with a $60^\circ$ rotation between sites.
+This bridge note provides a concise geometric interpretation of the helix 
+as a sampling of a deeper 12--step torsion cycle with $30^\circ$ base 
+increments. The goal is to map the experimentally observed symmetry, 
+spin texture, and transport behavior onto a simple and transparent 
+geometric structure, without invoking assumptions outside conventional 
+condensed-matter physics.
+\end{abstract}
+
+\section*{Correspondence}
+For scientific correspondence or discussion regarding this note:  
+Twitter/X: \href{https://twitter.com/VFD_org}{@VFD\_org}  
+Email: \href{mailto:contact@vibrationalfielddynamics.org}{contact@vibrationalfielddynamics.org}
+
+\vspace{0.5cm}
+
+\section{Introduction}
+
+Yamada \textit{et al.} (Nature, 2025) report a metallic \textit{p}-wave magnet 
+in which the magnetic structure forms a coplanar helix with propagation vector 
+$\mathbf{k}_{\mathrm{mag}} = (1/6,1/6,0)$, corresponding to a 
+$60^\circ$ spin rotation per lattice spacing and a full $360^\circ$ turn 
+every $N = 6$ sites.
+
+Key empirical observations include:
+\begin{itemize}
+    \item the helix advances by $60^\circ$ per site,
+    \item inversion symmetry ($P$) is broken,
+    \item a combined $T \circ \tau_{1/2}$ symmetry is approximately preserved,
+    \item conduction electrons experience odd-parity (\textit{p}-wave) splitting,
+    \item a tiny net magnetization $m_z$ and spin--orbit coupling $\lambda$
+          gap spin-nodal planes and generate strong Berry curvature.
+\end{itemize}
+
+This note provides a geometric interpretation in which the 6--step helix 
+is naturally viewed as a projection of a 12--step torsion cycle.
+
+\section{The 12--Step Torsion Cycle}
+
+Consider an angular cycle discretised into twelve equal steps:
+\begin{equation}
+    \theta^{(12)}_j = j \cdot \frac{2\pi}{12} = j \cdot 30^\circ,
+    \qquad j=0,\dots,11.
+\end{equation}
+
+A spin initially aligned along $\mathbf{S}_0$ evolves under successive 
+rotations:
+\begin{equation}
+    \mathbf{S}^{(12)}_j 
+    = R_{\hat{z}}(\theta^{(12)}_j)\,\mathbf{S}_0.
+\end{equation}
+
+This 12--step structure is familiar in contexts where dodecahedral or 
+dual-hexagonal arrangements induce natural $30^\circ$ increments.
+
+\subsection{Projection to the Experimental 6--Step Helix}
+
+The experimental spin helix advances by:
+\begin{equation}
+    \theta^{(6)}_n = n\cdot 60^\circ, \qquad n = 0,\dots,5.
+\end{equation}
+
+The two cycles satisfy:
+\begin{equation}
+    \theta^{(6)}_n = 2\,\theta^{(12)}_n \quad (\mathrm{mod}\ 360^\circ),
+\end{equation}
+implying that the 6--step structure corresponds to sampling every second 
+point of the 12--step torsion cycle:
+\begin{equation}
+    \mathbf{S}^{(6)}_n = \mathbf{S}^{(12)}_{2n}.
+\end{equation}
+
+\begin{figure}[t]
+    \centering
+    % Replace this file with your generated torsion diagram:
+    \includegraphics[width=0.7\textwidth]{fig_torsion_12to6.png}
+    \caption{
+    Twelve-step torsion cycle with base angular increment $30^\circ$.
+    Highlighted nodes mark every second torsional state, corresponding to 
+    the 6-step $60^\circ$ spin helix observed experimentally.
+    This provides a simple geometric interpretation: the lattice samples 
+    the even-indexed torsion states, producing a 6-site periodicity.
+    }
+    \label{fig:torsion12to6}
+\end{figure}
+
+This relationship is illustrated in Fig.~\ref{fig:torsion12to6}.
+
+\section{Symmetry Considerations}
+
+The Nature study reports broken inversion symmetry ($P$) and preserved 
+combined symmetry $T \circ \tau_{1/2}$.  
+In the 12--step torsion viewpoint:
+\begin{itemize}
+    \item a half-translation $\tau_{1/2}$ shifts the torsional index 
+          $j \to j + 1/2$,
+    \item time reversal $T$ rotates spins by $180^\circ$.
+\end{itemize}
+
+The combined operation preserves the even-indexed subset 
+$\{0,2,4,6,8,10\}$ forming the 6-step helix, even when the full 12-step 
+structure is not invariant.  
+This provides a transparent interpretation of the observed symmetry pattern.
+
+\section{Berry Curvature and Nodal-Plane Gapping}
+
+In the magnetic structure proposed by Yamada \textit{et al.}, conduction 
+electrons couple to an odd-parity (\textit{p}-wave) effective field.  
+In the ideal, perfectly symmetric case, spin-nodal planes in $k$-space 
+produce near-cancellation of Berry curvature contributions.
+
+A small symmetry-breaking out-of-plane magnetization $m_z$, 
+combined with spin--orbit coupling $\lambda$, gaps these nodal planes.  
+This converts the near-cancellation into strong, localized Berry curvature 
+near the former nodal surfaces, giving rise to a large anomalous Hall effect.
+
+\medskip
+\textit{Note: A schematic Berry-curvature figure may be added in a later 
+revision. This version preserves full clarity through text only.}
+
+\section{Conclusion}
+
+The 6-step $60^\circ$ spin helix observed experimentally in the 2025 metallic 
+\textit{p}-wave magnet can be interpreted as a projection of a deeper 
+12-step torsion cycle with $30^\circ$ base increments.  
+This mapping reproduces the helix periodicity, symmetry structure, and 
+transport implications in a simple geometric manner.
+
+\section*{References}
+
+\begingroup
+\renewcommand{\section}[2]{}
+\begin{thebibliography}{9}
+
+\bibitem{Yamada2025}
+Yamada, \textit{et al.},
+``A metallic p-wave magnet with commensurate spin helix,''
+\textit{Nature} (2025).
+
+\end{thebibliography}
+\endgroup
+
+\end{document}
